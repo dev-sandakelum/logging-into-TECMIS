@@ -1,8 +1,35 @@
 [
   {
-    "id": "notice-3209",
+    "id": "file-261204114611-BST - Exam Timetable (1).pdf",
     "section": "recent",
     "no": 1,
+    "posted_at": "2026-12-04 11:46",
+    "title": "AMENDED BST EXAM TIME TABLE - 2026 NOV/DEC",
+    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261204114611-BST - Exam Timetable (1).pdf",
+    "file": "261204114611-BST - Exam Timetable (1).pdf"
+  },
+  {
+    "id": "file-261204114557-ICT - Exam Timetable (1).pdf",
+    "section": "recent",
+    "no": 3,
+    "posted_at": "2026-12-04 11:45",
+    "title": "AMENDED ICT EXAM TIME TABLE - 2026 NOV/DEC",
+    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261204114557-ICT - Exam Timetable (1).pdf",
+    "file": "261204114557-ICT - Exam Timetable (1).pdf"
+  },
+  {
+    "id": "file-261204114540-ET - Exam Timetable (1).pdf",
+    "section": "recent",
+    "no": 2,
+    "posted_at": "2026-12-04 11:45",
+    "title": "AMENDED ET EXAM TIME TABLE - 2026 NOV/DEC",
+    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261204114540-ET - Exam Timetable (1).pdf",
+    "file": "261204114540-ET - Exam Timetable (1).pdf"
+  },
+  {
+    "id": "notice-3209",
+    "section": "recent",
+    "no": 4,
     "posted_at": "2026-12-01 11:11",
     "title": "REGARDING HOSTEL APPLICATION",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3209",
@@ -13,7 +40,7 @@
   {
     "id": "notice-3208",
     "section": "recent",
-    "no": 2,
+    "no": 5,
     "posted_at": "2026-11-30 15:13",
     "title": "POSTPONEMENT OF EXAMINATIONS SCHEDULED FOR 01 AND 02 DECEMBER 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3208",
@@ -24,7 +51,7 @@
   {
     "id": "notice-3207",
     "section": "recent",
-    "no": 3,
+    "no": 6,
     "posted_at": "2026-11-28 00:20",
     "title": "AMENDED EXAMINATION SCHEDULE",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3207",
@@ -33,36 +60,9 @@
     "links": []
   },
   {
-    "id": "file-261125120924-Amended BST Exam Timetable - Nov Dec 2026.pdf",
-    "section": "previous",
-    "no": 1,
-    "posted_at": "2026-11-25 12:09",
-    "title": "AMENDED ET EXAM TIME TABLE - 2026 NOV/DEC",
-    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261125120924-Amended BST Exam Timetable - Nov Dec 2026.pdf",
-    "file": "261125120924-Amended BST Exam Timetable - Nov Dec 2026.pdf"
-  },
-  {
-    "id": "file-261125120814-Amended ICT Exam Timetable - Nov Dec 2026.pdf",
-    "section": "previous",
-    "no": 2,
-    "posted_at": "2026-11-25 12:08",
-    "title": "AMENDED ICT EXAM TIME TABLE - 2026 NOV/DEC",
-    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261125120814-Amended ICT Exam Timetable - Nov Dec 2026.pdf",
-    "file": "261125120814-Amended ICT Exam Timetable - Nov Dec 2026.pdf"
-  },
-  {
-    "id": "file-261125120847-Amended BST Exam Timetable - Nov Dec 2026.pdf",
-    "section": "previous",
-    "no": 3,
-    "posted_at": "2026-11-25 12:08",
-    "title": "AMENDED BST EXAM TIME TABLE - 2026 NOV/DEC",
-    "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261125120847-Amended BST Exam Timetable - Nov Dec 2026.pdf",
-    "file": "261125120847-Amended BST Exam Timetable - Nov Dec 2026.pdf"
-  },
-  {
     "id": "notice-3203",
     "section": "previous",
-    "no": 4,
+    "no": 1,
     "posted_at": "2026-11-23 16:02",
     "title": "RESCHEDULING OF EXAMINATION SCHEDULED FOR 25 NOVEMBER 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3203",
@@ -73,7 +73,7 @@
   {
     "id": "file-261118122200-ICT - Repeat Overall 11112026112645.pdf",
     "section": "previous",
-    "no": 5,
+    "no": 2,
     "posted_at": "2026-11-18 12:22",
     "title": "ICT REPEAT OVERALL RESULTS - 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261118122200-ICT - Repeat Overall 11112026112645.pdf",
@@ -82,7 +82,7 @@
   {
     "id": "file-261118122126-ET - Repeat Overall 11112026112554.pdf",
     "section": "previous",
-    "no": 6,
+    "no": 3,
     "posted_at": "2026-11-18 12:21",
     "title": "ET REPEAT OVERALL RESULTS - 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261118122126-ET - Repeat Overall 11112026112554.pdf",
@@ -91,7 +91,7 @@
   {
     "id": "file-261118121831-Amanded Results - TG-2024-2191.pdf",
     "section": "previous",
-    "no": 7,
+    "no": 4,
     "posted_at": "2026-11-18 12:18",
     "title": "AMENDED EXAMINATION RESULTS - ET LEVEL1 SEEMSTER II (JUNE/JULY 2026)",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261118121831-Amanded Results - TG-2024-2191.pdf",
@@ -100,7 +100,7 @@
   {
     "id": "file-261118120636-Amanded Results - TG-2022-1467_rotated.pdf",
     "section": "previous",
-    "no": 8,
+    "no": 5,
     "posted_at": "2026-11-18 12:06",
     "title": "AMENDED EXAMINATION RESULTS - ET LEVEL 1 SEMESTER I - JUN/JUL 2025",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261118120636-Amanded Results - TG-2022-1467_rotated.pdf",
@@ -109,7 +109,7 @@
   {
     "id": "notice-3198",
     "section": "previous",
-    "no": 9,
+    "no": 6,
     "posted_at": "2026-11-17 17:26",
     "title": "CHANGE OF EXAMINATION DATES",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3198",
@@ -120,7 +120,7 @@
   {
     "id": "file-261116091822-notice 2.pdf",
     "section": "previous",
-    "no": 10,
+    "no": 7,
     "posted_at": "2026-11-16 09:18",
     "title": "CALLING HOSTEL APPLICATIONS",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261116091822-notice 2.pdf",
@@ -129,7 +129,7 @@
   {
     "id": "file-261111105101-ICT - Exam Timetable.pdf",
     "section": "previous",
-    "no": 11,
+    "no": 8,
     "posted_at": "2026-11-11 10:51",
     "title": "AMENDED ICT EXAM TIME TABLE",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261111105101-ICT - Exam Timetable.pdf",
@@ -138,7 +138,7 @@
   {
     "id": "file-261111105117-ET - Exam Timetable.pdf",
     "section": "previous",
-    "no": 12,
+    "no": 9,
     "posted_at": "2026-11-11 10:51",
     "title": "AMENDED ET EXAM TIME TABLE",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261111105117-ET - Exam Timetable.pdf",
@@ -147,7 +147,7 @@
   {
     "id": "file-261111105042-BST - Exam Timetable.pdf",
     "section": "previous",
-    "no": 13,
+    "no": 10,
     "posted_at": "2026-11-11 10:50",
     "title": "AMENDED BST EXAM TIME TABLE",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261111105042-BST - Exam Timetable.pdf",
@@ -156,7 +156,7 @@
   {
     "id": "file-261110185232-Veri ICT-11102026123858.pdf",
     "section": "previous",
-    "no": 14,
+    "no": 11,
     "posted_at": "2026-11-10 18:52",
     "title": "VERIFICATION RESULTS OF BICT JUNE/JULY 2026 EXAMINATION",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261110185232-Veri ICT-11102026123858.pdf",
@@ -165,7 +165,7 @@
   {
     "id": "notice-3190",
     "section": "previous",
-    "no": 15,
+    "no": 12,
     "posted_at": "2026-11-07 04:16",
     "title": "CA ELIGIBILITY OF TCS 2212- ACCOUNTING FOR TECHNOLOGISTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3190",
@@ -176,7 +176,7 @@
   {
     "id": "notice-3189",
     "section": "previous",
-    "no": 16,
+    "no": 13,
     "posted_at": "2026-11-07 03:59",
     "title": "NOTICE TO ALL STUDENTS TAKING SCIENTIFIC WRITING AND ENGLISH III",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3189",
@@ -189,7 +189,7 @@
   {
     "id": "notice-3188",
     "section": "previous",
-    "no": 17,
+    "no": 14,
     "posted_at": "2026-11-07 03:29",
     "title": "ELIGIBILITY OF ENGLISH I(ICT & BST) / LANGUAGE SKILLS ENHANCEMENT (ET)",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3188",
@@ -200,7 +200,7 @@
   {
     "id": "notice-3187",
     "section": "previous",
-    "no": 18,
+    "no": 15,
     "posted_at": "2026-11-06 11:10",
     "title": "END EXAMINATION TIME TABLE NOV/DEC 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3187",
@@ -211,7 +211,7 @@
   {
     "id": "notice-3186",
     "section": "previous",
-    "no": 19,
+    "no": 16,
     "posted_at": "2026-11-03 13:49",
     "title": "NOTICE REGARDING REPEAT EXAMINATION PAYMENTS - DEADLINE EXTENDED",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3186",
@@ -222,7 +222,7 @@
   {
     "id": "file-261103120826-Pay registration Fees Online using Peoples Bank.pdf",
     "section": "previous",
-    "no": 20,
+    "no": 17,
     "posted_at": "2026-11-03 12:08",
     "title": "INSTRUCTIONS TO PAY REPEAT EXAMINATION FEES ONLINE",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261103120826-Pay registration Fees Online using Peoples Bank.pdf",
@@ -231,7 +231,7 @@
   {
     "id": "file-261102132527-ET Recorrection-11022026112255 (3).pdf",
     "section": "previous",
-    "no": 21,
+    "no": 18,
     "posted_at": "2026-11-02 13:25",
     "title": "VERIFICATION RESULTS OF ET LEVEL 4 SEMESTER L EXAMINATION- JUNE/JULY 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261102132527-ET Recorrection-11022026112255 (3).pdf",
@@ -240,7 +240,7 @@
   {
     "id": "file-261030181726-Et-10302026171649.pdf",
     "section": "previous",
-    "no": 22,
+    "no": 19,
     "posted_at": "2026-10-30 18:17",
     "title": "VERIFICATION RESULTS OF BST LEVéL 2, 3, 4 SEMESTER I & LEVEL 1 SEMESTER IL EXAMINATION- JUNE/JULY 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261030181726-Et-10302026171649.pdf",
@@ -249,7 +249,7 @@
   {
     "id": "notice-3181",
     "section": "previous",
-    "no": 23,
+    "no": 20,
     "posted_at": "2026-10-29 14:45",
     "title": "NOTICE REGARDING REPEAT EXAMINATION PAYMENTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3181",
@@ -262,7 +262,7 @@
   {
     "id": "notice-3180",
     "section": "previous",
-    "no": 24,
+    "no": 21,
     "posted_at": "2026-10-26 14:31",
     "title": "NOTICE TO ICT STUDENTS TAKING ENGLISH III",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3180",
@@ -273,7 +273,7 @@
   {
     "id": "notice-3179",
     "section": "previous",
-    "no": 26,
+    "no": 23,
     "posted_at": "2026-10-26 14:30",
     "title": "NOTICE TO ET(REPEAT)BST(PROPER AND REPEAT) STUDENTS TAKING ENGLISH III",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3179",
@@ -284,7 +284,7 @@
   {
     "id": "notice-3178",
     "section": "previous",
-    "no": 25,
+    "no": 22,
     "posted_at": "2026-10-26 14:30",
     "title": "NOTICE TO ALL STUDENTS WHO MISSED CONTINUOUS ASSESSMENT AND MID EXAM IN ENGLISH III",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3178",
@@ -295,7 +295,7 @@
   {
     "id": "file-261022144654-ECON -CA 03.pdf",
     "section": "previous",
-    "no": 27,
+    "no": 24,
     "posted_at": "2026-10-22 14:46",
     "title": "TCS2112 - BUSINESS ECONOMICS CA 03 (ONLINE QUIZ)",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261022144654-ECON -CA 03.pdf",
@@ -304,7 +304,7 @@
   {
     "id": "notice-3175",
     "section": "previous",
-    "no": 28,
+    "no": 25,
     "posted_at": "2026-10-22 08:58",
     "title": "EXTENSION OF REGISTRATION DEADLINE FOR END-SEMESTER EXAMINATIONS AND REPEAT COURSE UNITS",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3175",
@@ -315,7 +315,7 @@
   {
     "id": "file-261017053620-Recorrection Notice - Copy - Copy.docx",
     "section": "previous",
-    "no": 29,
+    "no": 26,
     "posted_at": "2026-10-17 05:36",
     "title": "CALLING APPLICATIONS FOR VERFICATION OF RESULTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261017053620-Recorrection Notice - Copy - Copy.docx",
@@ -324,7 +324,7 @@
   {
     "id": "file-261016124344-ICT L 1 S 2.pdf",
     "section": "previous",
-    "no": 30,
+    "no": 27,
     "posted_at": "2026-10-16 12:43",
     "title": "ICT LEVEL 1 SEMESTER II EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261016124344-ICT L 1 S 2.pdf",
@@ -333,7 +333,7 @@
   {
     "id": "file-261015161717-ICT L 4 S 1.pdf",
     "section": "previous",
-    "no": 31,
+    "no": 28,
     "posted_at": "2026-10-15 16:17",
     "title": "ICT LEVEL 4 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261015161717-ICT L 4 S 1.pdf",
@@ -342,7 +342,7 @@
   {
     "id": "file-261015160253-ET L 4 S 1.pdf",
     "section": "previous",
-    "no": 32,
+    "no": 29,
     "posted_at": "2026-10-15 16:02",
     "title": "ET LEVEL 4 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261015160253-ET L 4 S 1.pdf",
@@ -351,7 +351,7 @@
   {
     "id": "file-261015150803-ICT L 3 S 1.pdf",
     "section": "previous",
-    "no": 33,
+    "no": 30,
     "posted_at": "2026-10-15 15:08",
     "title": "ICT LEVEL 3 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261015150803-ICT L 3 S 1.pdf",
@@ -360,7 +360,7 @@
   {
     "id": "file-261015143409-BST L 1 S 2.pdf",
     "section": "previous",
-    "no": 34,
+    "no": 31,
     "posted_at": "2026-10-15 14:34",
     "title": "BST LEVEL 1 SEMESTER II EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261015143409-BST L 1 S 2.pdf",
@@ -369,7 +369,7 @@
   {
     "id": "notice-3167",
     "section": "previous",
-    "no": 35,
+    "no": 32,
     "posted_at": "2026-10-14 15:54",
     "title": "REPEAT COURSE AND END EXAMINATION REGISTRATION FOR LEVEL 2 SEMESTER I",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3167",
@@ -380,7 +380,7 @@
   {
     "id": "file-261014134524-Application-for-verification-of-examination-grades-and-marks.pdf",
     "section": "previous",
-    "no": 36,
+    "no": 33,
     "posted_at": "2026-10-14 13:45",
     "title": "APPLICATION FORM FOR VERIFICATION OF RESULTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261014134524-Application-for-verification-of-examination-grades-and-marks.pdf",
@@ -389,7 +389,7 @@
   {
     "id": "file-261014134350-Recorrection Notice - Copy.pdf",
     "section": "previous",
-    "no": 37,
+    "no": 34,
     "posted_at": "2026-10-14 13:43",
     "title": "NOTICE TO APPLY FOR THE VERIFICATION OF RESULTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261014134350-Recorrection Notice - Copy.pdf",
@@ -398,7 +398,7 @@
   {
     "id": "notice-3164",
     "section": "previous",
-    "no": 38,
+    "no": 35,
     "posted_at": "2026-10-14 12:25",
     "title": "ONLINE QUIZ 02 OF TMS1113 FOUNDATION OF MATHEMATICS",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3164",
@@ -409,7 +409,7 @@
   {
     "id": "notice-3163",
     "section": "previous",
-    "no": 39,
+    "no": 36,
     "posted_at": "2026-10-13 10:20",
     "title": "TO SIGN FOR THE BURSARY INSTALLMENT FOR THE MONTH OF NOVEMBER , 2026",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3163",
@@ -426,7 +426,7 @@
   {
     "id": "file-261012172500-BSTF L 4 S 1.pdf",
     "section": "previous",
-    "no": 40,
+    "no": 37,
     "posted_at": "2026-10-12 17:25",
     "title": "BSTF LEVEL 4 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172500-BSTF L 4 S 1.pdf",
@@ -435,7 +435,7 @@
   {
     "id": "file-261012172529-BSTE L 4 S 1.pdf",
     "section": "previous",
-    "no": 41,
+    "no": 38,
     "posted_at": "2026-10-12 17:25",
     "title": "BSTE LEVEL 4 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172529-BSTE L 4 S 1.pdf",
@@ -444,7 +444,7 @@
   {
     "id": "file-261012172416-ET L 1 S 2.pdf",
     "section": "previous",
-    "no": 42,
+    "no": 39,
     "posted_at": "2026-10-12 17:24",
     "title": "ET LEVEL 1 SEMESTER II EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172416-ET L 1 S 2.pdf",
@@ -453,7 +453,7 @@
   {
     "id": "file-261012172323-ET L 3 S 1.pdf",
     "section": "previous",
-    "no": 43,
+    "no": 40,
     "posted_at": "2026-10-12 17:23",
     "title": "ET LEVEL 3 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172323-ET L 3 S 1.pdf",
@@ -462,7 +462,7 @@
   {
     "id": "file-261012172347-ET L 2 S 1.pdf",
     "section": "previous",
-    "no": 44,
+    "no": 41,
     "posted_at": "2026-10-12 17:23",
     "title": "ET LEVEL 2 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172347-ET L 2 S 1.pdf",
@@ -471,7 +471,7 @@
   {
     "id": "file-261012172250-ICT L 2 S 1.pdf",
     "section": "previous",
-    "no": 46,
+    "no": 43,
     "posted_at": "2026-10-12 17:22",
     "title": "ICT LEVEL 2 SEMESTER I EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172250-ICT L 2 S 1.pdf",
@@ -480,7 +480,7 @@
   {
     "id": "file-261012172217-BST L 2 S 1 - R-10122026125928.pdf",
     "section": "previous",
-    "no": 45,
+    "no": 42,
     "posted_at": "2026-10-12 17:22",
     "title": "BST LEVEL 2 SEMESTER I REPEAT EXAMINATION RESULTS - 2026 JUN/JUL",
     "url": "https://paravi.ruh.ac.lk/tecmis/downloads/Notices/261012172217-BST L 2 S 1 - R-10122026125928.pdf",
@@ -489,7 +489,7 @@
   {
     "id": "notice-3155",
     "section": "previous",
-    "no": 47,
+    "no": 44,
     "posted_at": "2026-10-12 16:55",
     "title": "CA 2 ON ENGLISH I/LANGUAGE SKILL ENHANCEMENT I FOR LEVEL1 SEMESTER1 STUDENTS",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3155",
@@ -503,7 +503,7 @@
   {
     "id": "notice-3154",
     "section": "previous",
-    "no": 48,
+    "no": 45,
     "posted_at": "2026-10-12 16:51",
     "title": "NOTICE TO ALL STUDENTS TAKING SCIENTIFIC WRITING",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3154",
@@ -514,7 +514,7 @@
   {
     "id": "notice-3153",
     "section": "previous",
-    "no": 50,
+    "no": 47,
     "posted_at": "2026-10-12 16:49",
     "title": "NOTICE TO ALL ICT, LEVEL II/SEMESTER I(ENG 2112) STUDENTS - CA 03",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3153",
@@ -525,12 +525,54 @@
   {
     "id": "notice-3152",
     "section": "previous",
-    "no": 49,
+    "no": 46,
     "posted_at": "2026-10-12 16:49",
     "title": "NOTICE TO ALL ICT, LEVEL II/SEMESTER I(ENG 2112) STUDENTS - CA 02",
     "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3152",
     "file": null,
     "content": "CA 02 on Dictation session on Advanced Academic Vocabulary will be held on 16th October 2026 during the regular lecture hour. No make\n\nup tests will be held so, your attendance is compulsory.",
     "links": []
+  },
+  {
+    "id": "notice-3151",
+    "section": "previous",
+    "no": 48,
+    "posted_at": "2026-10-12 16:46",
+    "title": "RECORRECTION NOTICE FOR LEVEL 3 SEMESTER I AND LEVEL 2 SEMESTER I – BBST",
+    "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3151",
+    "file": null,
+    "content": "Recorrection Notice\n\nApplication for Verification of Results",
+    "links": [
+      "https://paravi.ruh.ac.lk/tecmis/downloads/Recorrection%20Notice.docx",
+      "https://paravi.ruh.ac.lk/tecmis/downloads/Application%20%20for%20verification%20of%20examination%20grades%20and%20marks%20(1).pdf"
+    ]
+  },
+  {
+    "id": "notice-3147",
+    "section": "previous",
+    "no": 49,
+    "posted_at": "2026-10-09 23:31",
+    "title": "මහපොළ ශිෂ්‍යත්ව ප්‍රදානය -2024/2025",
+    "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3147",
+    "file": null,
+    "content": "2024/2025 ප්‍රවේශ වර්ෂයේ මහපොළ ශිෂ්‍යත්වය සඳහා හිමිකම් ලබා ඇති සිසුන් මහපොළ සහතික පත හා ප්‍රධාන ලිපිය පීඨ කාර්යාලයෙන් 2026 10.20 දිනට පෙර අත්සන යොදා භාරගන්නා ලෙස දන්වා සිටිමි. සහතික පත් භාර නොගන්නා සිසුන්ගේ මහපොළ ගෙවීම් මහපොළ අරමුදල මගින් අත්හිටුවනු ලැබේ.\n\nMahapola Notice and the Students List\n\nපීඨ කාර්‍යාලය.",
+    "links": [
+      "https://paravi.ruh.ac.lk/tecmis/downloads/Mahapola-10092026110021.pdf"
+    ]
+  },
+  {
+    "id": "notice-3146",
+    "section": "previous",
+    "no": 50,
+    "posted_at": "2026-10-09 22:52",
+    "title": "NOTICE FOR THE REPEAT STUDENTS OF - ACTIVE CITIZENSHIP (TCS1122)",
+    "url": "https://paravi.ruh.ac.lk/tecmis/forms/form_53_a.php?taskf=incl&noticeid=3146",
+    "file": null,
+    "content": "Students who have repeated the continuous assessments in Active Citizenship (TCS 1112) course are required to complete and submit the given assignments individually.\n\nPlease make sure that you complete all the assigned tasks and submit them according to the given instructions.\n\nIf you have any questions or concerns regarding the assignments, please meet Ms. Pramodi at the Department of Multidisciplinary Studies or send an email to the given email address: pramodi@fot.ruh.ac.lk\n\nContact No: 0772367002\n\n📌 Given Assignments:\n\nCA 01 - Identity Calendar\n\nCA 02 - One Scene, Two Conversations\n\nCA 03 - Community Map\n\nCA 04 -Project Proposal (in Progress)\n\nCA 05 - Presentation on Project (in Progress)\n\nThe assignment guidelines will be attached below.\n\nGuideline of CA 1\n\nGuideline of CA 2\n\nGuideline of CA 3\n\nPlease complete and submit all the assignments individually by 16th of October 2026.\n\nThank you.",
+    "links": [
+      "https://paravi.ruh.ac.lk/tecmis/downloads/TCS1112_Assignment1_Identity_Calendar_Guidelines.docx",
+      "https://paravi.ruh.ac.lk/tecmis/downloads/TCS1112_Assignment%202%20Guidelines.docx",
+      "https://paravi.ruh.ac.lk/tecmis/downloads/Assignment3_Guidelines.docx"
+    ]
   }
 ]
