@@ -123,9 +123,10 @@ def login_and_fetch(user: str, password: str) -> tuple[requests.Session, str]:
     """POST the login form, then fetch the NOTICE page and validate it."""
     session = make_session()
 
-    print("Connecting to TECMIS ...", flush=True)
+    entry = BASE_URL + "index.php"
+    print(f"[1/3] Opening {entry}", flush=True)
     try:
-        login_page = retry(lambda: session.get(BASE_URL + "index.php", timeout=(20, 60)))
+        login_page = retry(lambda: session.get(entry, timeout=(20, 60)))
     except requests.ConnectTimeout:
         raise SystemExit(
             f"Connection to {BASE_URL}index.php timed out before login. "
@@ -135,37 +136,60 @@ def login_and_fetch(user: str, password: str) -> tuple[requests.Session, str]:
         ) from None
     login_page.raise_for_status()
 
-    response = retry(lambda: session.post(
+    page = BeautifulSoup(login_page.content, "html.parser")
+    password_field = page.select_one('input[name="upwd"]')
+    form = password_field.find_parent("form") if password_field else None
+    if (login_page.url != entry or not form or not form.select_one('input[name="uname"]')
+            or form.get("method", "").lower() != "post"
+            or urljoin(entry, form.get("action", "")) != LOGIN_URL):
+        raise SystemExit("Unexpected TECMIS login form. No credentials were sent.")
+    fields = {i["name"]: i.get("value", "") for i in form.select('input[type="hidden"][name]')}
+    fields.update(uname=user, upwd=password)
+    print("[2/3] Submitting the TECMIS login form ...", flush=True)
+    response = session.post(
         LOGIN_URL,
-        data={"uname": user, "upwd": password},
-        headers={"Referer": BASE_URL + "index.php"},
+        data=fields,
+        headers={"Referer": login_page.url},
         timeout=60,
-    ))
+        allow_redirects=False,
+    )
+    if response.is_redirect:
+        destination = urljoin(LOGIN_URL, response.headers["Location"])
+        if not destination.startswith(BASE_URL) or response.status_code not in (301, 302, 303):
+            raise SystemExit("Unexpected TECMIS login redirect. Stopping.")
+        response = retry(lambda: session.get(destination, timeout=60))
     response.raise_for_status()
 
-    # Check if actually redirected to password change page (not just commented code)
-    if "mpcng.php" in response.url:
+    if urlparse(response.url).path.lower().endswith("/mpcng.php"):
         raise SystemExit(
-            "TECMIS is forcing a periodic password change for this account.\n"
-            "Log in once in a browser, change the password, update the "
-            "TECMIS_PASS secret, then re-run."
+            "TECMIS redirected you to the password-change page.\n"
+            "Complete the change in your browser, then retry with the new password. "
+            "Update TECMIS_PASS for GitHub Actions too."
         )
-    
-    # If we see the welcome message, login succeeded even if mpcng.php appears in comments
+
     if "Welcome!" not in response.text and "Log Out" not in response.text:
-        if "mpcng.php" in response.text and "<!--" not in response.text.split("mpcng.php")[0][-50:]:
+        active_html = re.sub(r"<!--.*?-->", "", response.text, flags=re.S)
+        if "mpcng.php" in active_html.lower():
             raise SystemExit(
-                "TECMIS is forcing a periodic password change for this account.\n"
-                "Log in once in a browser, change the password, update the "
-                "TECMIS_PASS secret, then re-run."
+                "The login page references a password change, but no redirect was confirmed.\n"
+                "Sign in through your browser to check whether TECMIS requires a change."
             )
 
-    print("Fetching the NOTICE page ...")
-    notices_page = retry(lambda: session.get(NOTICES_URL, timeout=60))
+    def login_required(html):
+        return "You Have Not Permission" in html or BeautifulSoup(
+            html, "html.parser"
+        ).select_one('form input[name="upwd"]') is not None
+
+    if login_required(response.text):
+        raise SystemExit("TECMIS returned the login form or denied access. Check your credentials.")
+    print("[3/3] Opening the NOTICE page ...", flush=True)
+    notices_page = retry(lambda: session.get(
+        NOTICES_URL, headers={"Referer": response.url}, timeout=60
+    ))
     notices_page.raise_for_status()
     html = notices_page.text
 
-    if "You Have Not Permission" in html or "name='uname'" in html:
+    if login_required(html):
         raise SystemExit(
             "Login failed: TECMIS did not accept the credentials.\n"
             "Check the TECMIS_USER / TECMIS_PASS secrets "
@@ -478,7 +502,13 @@ def main() -> None:
         default=".",
         help="Directory in which data/ and NOTICES.md are written (default: cwd).",
     )
+    parser.add_argument(
+        "--prompt-login", action="store_true",
+        help="Enter TECMIS credentials interactively without saving them.",
+    )
     args = parser.parse_args()
+    if args.prompt_login and args.parse_file:
+        parser.error("--prompt-login requires live mode")
 
     load_dotenv()
     out_dir = Path(args.out_dir).resolve()
@@ -490,11 +520,18 @@ def main() -> None:
     else:
         user = __import__("os").environ.get("TECMIS_USER", "")
         password = __import__("os").environ.get("TECMIS_PASS", "")
+        if args.prompt_login:
+            from getpass import getpass
+
+            if not sys.stdin.isatty():
+                parser.error("--prompt-login requires an interactive terminal")
+            user = input("TECMIS username: ").strip()
+            password = getpass("TECMIS password: ")
         if not user or not password:
             raise SystemExit(
                 "TECMIS_USER / TECMIS_PASS are not set.\n"
                 "Add them as repository secrets (GitHub Actions) or to a local "
-                ".env file, or use --parse-file for offline testing."
+                ".env file, use --prompt-login locally, or use --parse-file for offline testing."
             )
         session, html = login_and_fetch(user, password)
 
