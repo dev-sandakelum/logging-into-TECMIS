@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   scrape-and-commit:
-    runs-on: ubuntu-latest
+    # Optionally set TECMIS_RUNNER to a trusted Linux runner label with TECMIS access.
+    runs-on: ${{ vars.TECMIS_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5

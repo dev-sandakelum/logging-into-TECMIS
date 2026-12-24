@@ -123,8 +123,16 @@ def login_and_fetch(user: str, password: str) -> tuple[requests.Session, str]:
     """POST the login form, then fetch the NOTICE page and validate it."""
     session = make_session()
 
-    print("Logging in to TECMIS ...")
-    login_page = retry(lambda: session.get(BASE_URL + "index.php", timeout=60))
+    print("Connecting to TECMIS ...", flush=True)
+    try:
+        login_page = retry(lambda: session.get(BASE_URL + "index.php", timeout=(20, 60)))
+    except requests.ConnectTimeout:
+        raise SystemExit(
+            f"Connection to {BASE_URL}index.php timed out before login. "
+            "No credentials were sent. Check connectivity from the runner. "
+            "If this persists in GitHub Actions, set the TECMIS_RUNNER repository "
+            "variable to a trusted Linux runner label with access to TECMIS."
+        ) from None
     login_page.raise_for_status()
 
     response = retry(lambda: session.post(
